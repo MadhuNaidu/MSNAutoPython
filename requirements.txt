@@ -1,0 +1,9 @@
+selenium
+requests
+paramiko
+pandas
+pytest
+pytest-xdist
+pytest-html
+pytest-order
+pytest-dependency
